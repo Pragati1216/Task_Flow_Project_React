@@ -53,9 +53,11 @@ Smooth animations using Framer Motion
 
 
 ### GitHub repository link :
-https://github.com/Pragati1216/Task_Flow_Project.git
+https://github.com/Pragati1216/Task_Flow_Project_React.git
 
 ### Live Demo Link:
+task-flow-react-project.netlify.app
 
 ### Short Video:
+src\assets\video_2026-01-31_08-47-18.mp4
 
